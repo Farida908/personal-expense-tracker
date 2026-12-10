@@ -48,11 +48,9 @@ L'application fonctionne dans un terminal Python. Les captures d'écran ci-desso
 
 ### Menu principal
 
-![Menu de l'application](expense-menu.png)
 
 ### Statistiques des dépenses
 
-![Statistiques](expense-statistiques.png)
 
 ## Compétences mises en pratique
 
@@ -61,5 +59,3 @@ Programmation Python, manipulation de fichiers, validation des données, calculs
 ## Auteur
 
 Farida Khuseinova
-
-Projet personnel réalisé dans le cadre de mon apprentissage de la programmation.
